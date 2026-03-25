@@ -1,0 +1,101 @@
+html{scroll-behavior: smooth;}
+/*HACE QUE EL SCROLL SEA MAS SUAVE PARA EL USUARIO*/
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f9f6e0;
+}
+
+#menu {
+    background: #006241;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 2;
+}
+
+#menu li {
+    list-style: none;
+    display: inline;
+    margin-right: 40px;
+}
+
+#menu a {
+    color: #fff;
+    text-decoration: none;
+    font-family: "Open Sans", sans-serif;
+}
+
+#principal {
+    width: 500px;
+    margin: auto;
+    position: relative;
+}
+
+.contenido{
+    margin: 100px 0;
+    border: 1px solid #ccc;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px #ddd;
+    background: #fff;
+}
+
+h1{
+    font-family: "Oswald", sans-serif;
+    font-size: 3em;
+    margin: 0%;
+    text-align: center;
+}
+
+h2{
+    font-family: sans-serif;
+    padding-top: 70px;
+}
+
+p{
+    font-family: sans-serif;
+    line-height: 1.5;
+    color: #667;
+}
+
+/* FORMULARIO */
+fieldset{
+    border: 1px solid #ccc;
+}
+
+legend{
+    font-style: italic;
+}
+
+label{
+    font-weight: bold;
+}
+
+input, textarea{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 250px;
+    padding: 10px 10px 20px;
+}
+
+textarea{
+    height: 100px;
+}
+
+/* BOTON VERDE */
+button{
+    background-color: #006241;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+button:hover{
+    opacity: 0.8;
+}
